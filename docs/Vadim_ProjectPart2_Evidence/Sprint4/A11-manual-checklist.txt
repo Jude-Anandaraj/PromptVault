@@ -1,0 +1,16 @@
+A11 manual check
+Date: 5 December 2026
+Site: https://prompt-valut.netlify.app/
+
+Test | Expected | Actual | Result
+Home loads | Page opens | Chrome shows the PromptVault home, search box, and Explore prompts | Pass
+Login page | Sign-in form | login-desktop.png shows email, password, Log in | Pass
+Guest opens /create | Sent to login | create-as-guest.png is the login page | Pass
+Browse prompts on the home page | Cards from the API | API returned 13 prompts. The home screenshot says 0 prompts | Fail
+Open a prompt URL directly | Prompt detail | prompt-detail-loading.png stayed on Loading prompt... | Fail
+Sign up in the browser | Account page | Not clicked. API register returned 201 | Not run
+Edit profile | Saved profile | Not run | Not run
+Delete a disposable account in the browser | Account gone | Not run | Not run
+Edit and delete a prompt in the browser | Owner only | Done on the API, not in the browser. See A07 | API only
+
+Screenshots for this list are in Sprint4/screenshots and Sprint5/ProductionQA/screenshots.

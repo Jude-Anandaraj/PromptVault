@@ -1,0 +1,21 @@
+PromptVault Part 2 evidence
+Vadim Gubin 301538942
+Checked 5 December 2026 against https://prompt-valut.netlify.app/
+No passwords, tokens, or database URLs are in this folder.
+
+What passed
+A07 prompt API. Register, list, invalid body, guest create, owner create, owner edit, owner delete, and a second member blocked with 403. The test prompt was deleted.
+A08 member block. A normal member gets 403 on category create, rename, and delete. Message: Only admins can do this.
+Guest create. Opening /create while signed out shows the login page.
+GitHub. Jude, Amitabh, and Vadim each have real commits. Links are in Sprint4/A13-github-commits.txt.
+
+What did not pass, or was not finished
+Home page screenshot shows 0 prompts. GET /api/prompts returned 13 at the same time. The list on the page needs a retest in a normal browser.
+Prompt detail page stayed on "Loading prompt..." in the headless shot. The API read of a prompt did return 200 during A07.
+A08 admin success was not tested. There is no admin login in this run, so adding and renaming a category as admin is not proven. Deleting a category that a prompt still uses was not tested.
+A11 browser signup, profile edit, and account delete were not clicked through. Only the API register and the pages in the screenshots were checked.
+B04 and B05 Cypress were not run. No video.
+B14 Jira was not opened. This PC has no Jira session, so there is no backlog PDF and no board shot.
+B16 mobile home clips the headline and the Sign up label. Edge opened the same home page. Firefox was not used.
+
+Two disposable example.com accounts were created for A07. The prompt they made was deleted. There is no account-delete call in this run.

@@ -1,0 +1,16 @@
+A08 categories
+Site: https://prompt-valut.netlify.app/api
+Date: 5 December 2026
+
+GET /categories | 200 | Pass
+Names returned: Coding, Images, Studying, Writing
+
+Signed in as a normal member, not an admin:
+POST /categories | 403 | Only admins can do this.
+PUT /categories/Writing | 403 | Only admins can do this.
+DELETE /categories/Writing | 403 | Only admins can do this.
+
+Not tested
+Admin add, rename, and delete. No admin account was used.
+Delete of a category that still has a prompt. Not run.
+No Categories admin page was opened in the browser. The screenshots in this folder do not show one.

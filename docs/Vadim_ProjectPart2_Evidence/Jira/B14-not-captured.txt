@@ -1,0 +1,6 @@
+B14 Jira
+Date: 5 December 2026
+
+The board link is on the team note. This PC is not signed into Jira.
+No backlog PDF and no Scrum board shot were saved.
+Do not mark B14 Done from this folder.

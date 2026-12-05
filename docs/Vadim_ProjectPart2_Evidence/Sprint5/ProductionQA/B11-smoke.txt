@@ -1,0 +1,15 @@
+B11 deployed site
+URL: https://prompt-valut.netlify.app/
+Date: 5 December 2026
+
+Check | Expected | Actual | Result
+Home | Page opens | Opened in Chrome. Search box and Explore prompts are on the page | Pass
+Login | Form opens | /login shows the sign-in form | Pass
+Guest create | Blocked | /create shows the login page | Pass
+Search and prompt cards | Cards on the home page | GET /api/prompts returned 13. The home screenshot says 0 prompts | Fail
+Prompt detail refresh | Direct URL shows the prompt | /prompts/6b0b14168ce7f927ca660b7c stayed on Loading prompt... | Fail
+Account and profile pages | Open while signed in | Not signed in through the browser | Not run
+Role limits on the site | Admin pages hidden from a member | Not clicked. API member category writes returned 403 | API only
+
+API create, edit, and delete of a disposable prompt passed. See Sprint4/A07-backend-test-log.txt.
+That prompt was removed.

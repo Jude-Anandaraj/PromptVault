@@ -1,0 +1,26 @@
+A13 GitHub
+Repo: https://github.com/Jude-Anandaraj/PromptVault
+Read from the public commit list on 5 December 2026.
+Jira screenshots are not in this folder. See Jira/B14-not-captured.txt.
+
+Vadim Gubin
+https://github.com/Jude-Anandaraj/PromptVault/commit/c9b3f7f69aab41c99f6becc0a246e27a16c23c5c
+V2 Add prompt and category API
+Merged by https://github.com/Jude-Anandaraj/PromptVault/commit/038b671c1fe6e9eece5d8c8374728fa6490f09ae
+Merge pull request #6 from Jude-Anandaraj/feature/prompts
+
+Jude Anandaraj
+https://github.com/Jude-Anandaraj/PromptVault/commit/eea574ad95ba16e750a62c9efe1bcaab7f716ec2
+Implemented admin features
+https://github.com/Jude-Anandaraj/PromptVault/commit/70df1b76d542c13c03d17bfd06951a2043d58ef9
+Added Postman Collections
+https://github.com/Jude-Anandaraj/PromptVault/commit/cf3b5dc1f6221ef95bdb6c62b604da04e7bb3f22
+Merge pull request #9, member pages and profile
+
+Amitabh Bhattacharjee
+https://github.com/Jude-Anandaraj/PromptVault/commit/36d1aef0c8463ffdd7f4c0118119f801f3bbdfc6
+feat: add member directory and profile pages
+https://github.com/Jude-Anandaraj/PromptVault/commit/12de2747ff7cafb3374778e71c0d20b88dcba72e
+SCRUM-30 Add frontend API service
+https://github.com/Jude-Anandaraj/PromptVault/commit/c00f32a7c5ff176710b9071d9d18bb4713e33f1e
+SCRUM-44 SCRUM-46 SCRUM-48 SCRUM-50 Clean EDD Markdown
