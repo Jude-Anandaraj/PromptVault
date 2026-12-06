@@ -17,6 +17,13 @@
   # The React app and the API are on the same site, so the API address is just /api.
   VITE_API_BASE_URL = "/api"
 
+# Files in /assets have a content hash in their name (e.g. index-Cn_1240W.js), so a changed
+# file always gets a new name. Browsers can keep them for a year without checking again.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
 # Send API requests to the function.
 [[redirects]]
   from = "/api/*"

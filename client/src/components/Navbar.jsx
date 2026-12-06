@@ -1,6 +1,9 @@
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import { Plus, LogOut, UserRound, Tag, UsersRound, CircleUserRound, Compass } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
+// Small WebP copies of the logo, sized for the navbar (2x for sharp screens).
+import logo from "../assets/promptvault-logo-nav.webp";
+import logo2x from "../assets/promptvault-logo-nav@2x.webp";
 export default function Navbar() {
   const { user, signOut } = useAuth();
   const navigate = useNavigate();
@@ -9,7 +12,7 @@ export default function Navbar() {
     <header className="topbar">
       <div className="nav-inner">
         <Link to="/" className="brand" aria-label="PromptVault home">
-          <img src="/promptvault-logo.png" alt="" className="brand-logo" />
+          <img src={logo} srcSet={`${logo} 1x, ${logo2x} 2x`} width="88" height="48" alt="" className="brand-logo" />
         </Link>
         <nav>
           <NavLink to="/" end aria-label="Explore" title="Explore">

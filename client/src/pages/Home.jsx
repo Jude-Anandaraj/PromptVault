@@ -3,6 +3,9 @@ import { Link } from "react-router-dom";
 import { Search, Sparkles } from "lucide-react";
 import PromptCard from "../components/PromptCard";
 import { api } from "../services/api";
+// Small WebP copies of the logo, sized for the hero (2x for sharp screens).
+import heroLogo from "../assets/promptvault-logo-hero.webp";
+import heroLogo2x from "../assets/promptvault-logo-hero@2x.webp";
 export default function Home() {
   const [q, setQ] = useState("");
   const [category, setCategory] = useState("All");
@@ -52,7 +55,15 @@ export default function Home() {
         <div className="hero-glow" />
         <div className="hero-content">
           <Link to="/" className="hero-brand" aria-label="PromptVault home">
-            <img src="/promptvault-logo.png" alt="" className="hero-logo" />
+            {/* width and height reserve the space, so the page does not jump when the image loads. */}
+            <img
+              src={heroLogo}
+              srcSet={`${heroLogo} 1x, ${heroLogo2x} 2x`}
+              width="180"
+              height="98"
+              alt=""
+              className="hero-logo"
+            />
           </Link>
           <span className="eyebrow">
             <Sparkles size={14} /> YOUR AI WORKSPACE
