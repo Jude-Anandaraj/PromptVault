@@ -1,3 +1,4 @@
+import { startTransition } from "react";
 import { Link, NavLink, useNavigate } from "react-router-dom";
 import { Plus, LogOut, UserRound, Tag, UsersRound, CircleUserRound, Compass } from "lucide-react";
 import { useAuth } from "../context/AuthContext";
@@ -52,8 +53,13 @@ export default function Navbar() {
                 title="Sign out"
                 aria-label="Sign out"
                 onClick={() => {
-                  signOut();
-                  navigate("/");
+                  // React Router runs navigate() as a transition, so on its own it happens after
+                  // signOut(). The members-only page would then see no user and redirect to the
+                  // Sign In page. Running both together sends the user to Explore every time.
+                  startTransition(() => {
+                    signOut();
+                    navigate("/");
+                  });
                 }}
               >
                 <LogOut size={17} />
