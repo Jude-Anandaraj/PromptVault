@@ -1,5 +1,9 @@
 // Shared helpers for the PromptVault end-to-end tests.
 
+// Screenshots show what is on screen. A full-page capture repeats the sticky navbar
+// in every section it stitches together.
+Cypress.Screenshot.defaults({ capture: "viewport" });
+
 // The API lives on the same site under /api, unless API_URL is set (e.g. for a local server).
 export function apiUrl(path) {
   const base = Cypress.expose("API_URL") || `${Cypress.config("baseUrl")}/api`;

@@ -45,6 +45,9 @@ describe("Member journey", { testIsolation: false }, () => {
     cy.navLink("My profile").should("be.visible");
     cy.get('header button[aria-label="Sign out"]').should("contain", "Sign out");
     cy.contains("header a", "Sign In").should("not.exist");
+    cy.get(".prompt-card").should("have.length.greaterThan", 0);
+    // Clicking the button scrolled the form; start the screenshot from the top of Explore.
+    cy.scrollTo("top");
     cy.screenshot("10-member-signed-in-navigation");
   });
 
@@ -198,6 +201,7 @@ describe("Member journey", { testIsolation: false }, () => {
         .its("status")
         .should("eq", 401),
     );
+    cy.get(".prompt-card").should("have.length.greaterThan", 0);
     cy.screenshot("19-member-account-deleted");
   });
 });
