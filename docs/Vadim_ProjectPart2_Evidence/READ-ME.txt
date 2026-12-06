@@ -1,5 +1,5 @@
 PromptVault Part 2 evidence
-Vadim Gubin 301538942
+Vadim Gubin
 Checked 5 December 2026 against https://prompt-valut.netlify.app/
 No passwords, tokens, or database URLs are in this folder.
 
@@ -19,3 +19,16 @@ B14 Jira was not opened. This PC has no Jira session, so there is no backlog PDF
 B16 mobile home clips the headline and the Sign up label. Edge opened the same home page. Firefox was not used.
 
 Two disposable example.com accounts were created for A07. The prompt they made was deleted. There is no account-delete call in this run.
+
+Follow-up by Jude Anandaraj, 6 December 2026
+Student ID removed from this file, because the repository is public (see docs/README.md).
+Home page "0 prompts" and prompt detail "Loading prompt...": retested in Chrome after the page
+finished loading. The list shows every prompt and the detail page opens. These screenshots were
+taken before the API answered; the count reads "0 prompts" only while the list is loading.
+Mobile header (B16): retested at 360 and 390 pixels wide. The headline and Sign up fit. The
+screenshot was taken before the web fonts loaded.
+Edge (B16): home-desktop-edge.png was removed. It was an exact copy of home-desktop-chrome.png,
+so it did not show Edge.
+Cypress (B04, B05): added later in PR #14. 18 of 18 tests passed on the live site. The
+recordings, screenshots and output are in docs/testing/cypress/.
+The disposable test accounts were deleted with npm run cleanup (PR #16).

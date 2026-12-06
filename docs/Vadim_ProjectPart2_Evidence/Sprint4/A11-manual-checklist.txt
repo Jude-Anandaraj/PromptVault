@@ -14,3 +14,6 @@ Delete a disposable account in the browser | Account gone | Not run | Not run
 Edit and delete a prompt in the browser | Owner only | Done on the API, not in the browser. See A07 | API only
 
 Screenshots for this list are in Sprint4/screenshots and Sprint5/ProductionQA/screenshots.
+
+Retest by Jude Anandaraj, 6 December 2026: the two Fail rows pass once the page has finished
+loading. See READ-ME.txt.

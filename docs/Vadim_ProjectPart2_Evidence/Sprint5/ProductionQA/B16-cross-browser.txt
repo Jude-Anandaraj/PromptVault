@@ -11,8 +11,11 @@ home-mobile-chrome.png
 The headline is cut off on the right. The top right control reads "Sig" because Sign up does not fit. The prompt area still says Loading prompts...
 
 Edge desktop 1280x800
-home-desktop-edge.png
-The home page opened. Same layout as the Chrome desktop shot.
+Removed on 6 December 2026: home-desktop-edge.png was an exact copy of
+home-desktop-chrome.png, so it did not show Edge.
 
 Firefox was not used.
 No layout fix was made in this pass. The clipped mobile header is still there.
+
+Retest by Jude Anandaraj, 6 December 2026: at 360 and 390 pixels wide the headline and Sign up
+fit once the fonts have loaded. See READ-ME.txt.
