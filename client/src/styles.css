@@ -31,6 +31,20 @@ textarea,
 select {
   font: inherit;
 }
+:focus-visible {
+  outline: 3px solid #7ce5d7;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
 .topbar {
   height: 72px;
   border-bottom: 1px solid #202b40;
@@ -62,6 +76,18 @@ select {
 .brand-wordmark {
   color: #eef2fa;
   font: 800 17px Manrope, sans-serif;
+}
+.brand-logo {
+  display: block;
+  width: 88px;
+  height: 48px;
+  object-fit: contain;
+}
+.hero-logo {
+  display: block;
+  width: min(180px, 62vw);
+  height: auto;
+  margin: 0 auto;
 }
 .hero-brand {
   display: inline-block;
@@ -115,6 +141,23 @@ select {
   color: #aab5c8;
   cursor: pointer;
   padding: 7px;
+}
+.sign-out-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.sign-out-text {
+  font-size: 13px;
+}
+.text-button {
+  margin-left: 12px;
+  border: 0;
+  background: none;
+  color: #ffd0d9;
+  font-weight: 700;
+  text-decoration: underline;
+  cursor: pointer;
 }
 .button {
   border: 0;
@@ -560,6 +603,16 @@ select {
   }
   .brand {
     font-size: 16px;
+  }
+  .brand-logo {
+    width: 68px;
+    height: 38px;
+  }
+  .hero-logo {
+    width: min(156px, 62vw);
+  }
+  .sign-out-text {
+    display: none;
   }
   .brand-icon {
     width: 30px;

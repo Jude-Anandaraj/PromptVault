@@ -10,6 +10,7 @@ export default function Home() {
   const [categories, setCategories] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState("");
+  const [refresh, setRefresh] = useState(0);
   useEffect(() => {
     let active = true;
     api
@@ -40,7 +41,7 @@ export default function Home() {
     return () => {
       active = false;
     };
-  }, [q, category]);
+  }, [q, category, refresh]);
   const filters = [
     "All",
     ...new Set([...categories, ...(category !== "All" ? [category] : [])]),
@@ -50,7 +51,9 @@ export default function Home() {
       <section className="hero">
         <div className="hero-glow" />
         <div className="hero-content">
-          <Link to="/" className="hero-brand" aria-label="PromptVault home">PromptVault</Link>
+          <Link to="/" className="hero-brand" aria-label="PromptVault home">
+            <img src="/promptvault-logo.png" alt="" className="hero-logo" />
+          </Link>
           <span className="eyebrow">
             <Sparkles size={14} /> YOUR AI WORKSPACE
           </span>
@@ -104,11 +107,15 @@ export default function Home() {
             </button>
           )}
         </div>
-        {error && (
-          <div className="alert error">{error}</div>
-        )}
         {loading ? (
-          <div className="empty-state">Loading prompts...</div>
+          <div className="empty-state" role="status">Loading prompts...</div>
+        ) : error ? (
+          <div className="alert error" role="alert">
+            <span>{error}</span>
+            <button type="button" className="text-button" onClick={() => setRefresh((value) => value + 1)}>
+              Try again
+            </button>
+          </div>
         ) : prompts.length ? (
           <div className="prompt-grid">
             {prompts.map((p) => (
