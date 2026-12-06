@@ -44,6 +44,25 @@ Both versions were built the same way as on Netlify (`VITE_API_BASE_URL=/api`), 
 
 The local server is on the same machine, so its times are shorter than the live site's. The live "after" results are added below once this change is deployed.
 
-## After (live site)
+## After (live site, 6 December 2026, commit fd8295b, PR #12)
 
-To be added after the merge and Netlify deploy.
+Same tool and method as the "before" check, run after Netlify deployed PR #12. Middle of 3 runs.
+
+| | Performance | Accessibility | Best Practices | SEO | First Contentful Paint | Largest Contentful Paint | Layout shift (CLS) | Page weight |
+|---|---|---|---|---|---|---|---|---|
+| Mobile | 99 | 100 | 100 | 100 | 1.5 s | 1.5 s | 0.004 | 157 KiB |
+| Desktop | 100 | 100 | 100 | 100 | 0.5 s | 0.5 s | 0.002 | 148 KiB |
+
+Full reports: `lighthouse-after-mobile.html`, `lighthouse-after-desktop.html`.
+
+## Before and after
+
+| | Before | After | Change |
+|---|---|---|---|
+| Performance, mobile | 95 | 99 | +4 |
+| Performance, desktop | 98 | 100 | +2 |
+| SEO | 92 | 100 | +8 |
+| Largest Contentful Paint, mobile | 2.0 s | 1.5 s | 25% faster |
+| First Contentful Paint, desktop | 0.8 s | 0.5 s | 38% faster |
+| Layout shift (CLS), mobile | 0.084 | 0.004 | 95% less |
+| Page weight | 232 KiB | 157 KiB | 32% smaller |
