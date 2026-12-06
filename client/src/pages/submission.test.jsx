@@ -60,8 +60,10 @@ describe("PromptVault interface", () => {
 
   it("shows the PromptVault logo link on Explore", () => {
     renderInRouter(<Home />);
-    expect(screen.getByRole("link", { name: "PromptVault home" })).toBeTruthy();
-    expect(document.querySelector('img[src="/promptvault-logo.png"]')).toBeTruthy();
+    const homeLink = screen.getByRole("link", { name: "PromptVault home" });
+    const logo = homeLink.querySelector("img.hero-logo");
+    expect(logo).toBeTruthy();
+    expect(logo.getAttribute("src")).toContain("promptvault-logo-hero");
   });
 
   it("shows visitor navigation without member-only links", () => {
