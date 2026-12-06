@@ -71,7 +71,7 @@ export default function Home() {
           <h1>
             Find the prompt.
             <br />
-            <span>Unlock the idea.</span>
+            <span>Unlock the idea(CI/CD Demo).</span>
           </h1>
           <p>
             Discover useful prompts, share what works, and build better things
