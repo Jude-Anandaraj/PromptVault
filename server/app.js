@@ -16,8 +16,8 @@ app.use(cors({ origin: process.env.CLIENT_ORIGIN || 'http://localhost:5173' }));
 app.use(express.json());
 
 // Health check: confirms the API is running and the database is connected.
-app.get('/api/health', (req, res) => {
-  const connected = isDBConnected();
+app.get('/api/health', async (req, res) => {
+  const connected = await isDBConnected();
   res.status(connected ? 200 : 503).json({
     status: connected ? 'ok' : 'error',
     database: connected ? 'connected' : 'disconnected'

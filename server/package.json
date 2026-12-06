@@ -10,7 +10,8 @@
     "dev": "node --watch server.js",
     "seed": "node scripts/seed-categories.js",
     "seed:demo": "node scripts/seed-categories.js && node scripts/seed-demo.js",
-    "make-admin": "node scripts/make-admin.js"
+    "make-admin": "node scripts/make-admin.js",
+    "cleanup": "node scripts/cleanup-test-data.js"
   },
   "engines": {
     "node": ">=22"

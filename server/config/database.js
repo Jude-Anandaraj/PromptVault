@@ -31,6 +31,15 @@ async function openConnection() {
   mongoose.connection.on('error', (err) => console.error(`MongoDB error: ${err.message}`));
 }
 
-export function isDBConnected() {
-  return mongoose.connection.readyState === 1;
+// Asks the database to answer a ping, which also reconnects if the connection had dropped.
+// Checking only the connection state is not enough on Netlify: after the function has been
+// idle, the state can read "disconnected" for a moment even though the next query works.
+export async function isDBConnected() {
+  if (!mongoose.connection.db) return false; // never connected
+  try {
+    await mongoose.connection.db.admin().command({ ping: 1 });
+    return true;
+  } catch {
+    return false;
+  }
 }
