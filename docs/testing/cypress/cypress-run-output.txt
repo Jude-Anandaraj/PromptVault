@@ -1,0 +1,148 @@
+
+> promptvault-e2e@1.0.0 e2e
+> cypress run --browser chrome
+
+
+================================================================================
+
+  (Run Starting)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Cypress:        16.5.0                                                                         │
+  │ Browser:        Chrome 157 (headless)                                                          │
+  │ Node Version:   v24.22.2                                                        │
+  │ Specs:          2 found (01-visitor.cy.js, 02-member-journey.cy.js)                            │
+  │ Searched:       cypress/e2e/**/*.cy.js                                                         │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Running:  01-visitor.cy.js                                                                (1 of 2)
+
+
+  Visitor
+    ✓ shows the landing page with the site name, team logo and the list of prompts (2210ms)
+    ✓ shows the visitor navigation and marks the current page (587ms)
+    ✓ searches the prompts (3303ms)
+    ✓ filters the prompts by category (1543ms)
+    ✓ opens a prompt and shows its details (1917ms)
+    ✓ sends a visitor to Sign In when they open a members-only page (1566ms)
+    ✓ fits a phone screen without sideways scrolling (793ms)
+
+
+  7 passing (12s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        7                                                                                │
+  │ Passing:      7                                                                                │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  5                                                                                │
+  │ Video:        true                                                                             │
+  │ Duration:     12 seconds                                                                       │
+  │ Spec Ran:     01-visitor.cy.js                                                                 │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  e2e/cypress     (1280x800)
+     /screenshots/01-visitor.cy.js/01-visitor-landing-page.png
+  -  e2e/cypress     (1280x800)
+     /screenshots/01-visitor.cy.js/02-visitor-search.png
+  -  e2e/cypress     (1280x800)
+     /screenshots/01-visitor.cy.js/03-visitor-category-filter.png
+  -  e2e/cypress     (1280x800)
+     /screenshots/01-visitor.cy.js/04-visitor-prompt-detail.png
+  -  e2e/cypress      (375x812)
+     /screenshots/01-visitor.cy.js/05-visitor-mobile.png
+
+
+  (Video)
+
+  -  Video output: e2e/cypress/videos/01-visitor.cy.js.mp4
+
+
+────────────────────────────────────────────────────────────────────────────────────────────────────
+
+  Running:  02-member-journey.cy.js                                                         (2 of 2)
+
+
+  Member journey
+    ✓ signs up for a new account (3401ms)
+    ✓ creates a prompt (2947ms)
+    ✓ edits the prompt (1878ms)
+    ✓ finds the prompt on Explore with the search box (911ms)
+    ✓ shows the member's details and prompts on My Profile (1100ms)
+    ✓ lists the member on the Users page and opens their page (2090ms)
+    ✓ updates the account name (1463ms)
+    ✓ deletes the prompt (1718ms)
+    ✓ signs out and signs back in (1624ms)
+    ✓ rejects a wrong password (3631ms)
+    ✓ deletes the account (2959ms)
+
+
+  11 passing (24s)
+
+
+  (Results)
+
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ Tests:        11                                                                               │
+  │ Passing:      11                                                                               │
+  │ Failing:      0                                                                                │
+  │ Pending:      0                                                                                │
+  │ Skipped:      0                                                                                │
+  │ Screenshots:  10                                                                               │
+  │ Video:        true                                                                             │
+  │ Duration:     24 seconds                                                                       │
+  │ Spec Ran:     02-member-journey.cy.js                                                          │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+
+
+  (Screenshots)
+
+  -  e2e/cypress     (1280x800)
+     /screenshots/02-member-journey.cy.js/10-member-signed-in-navigation.png
+  -  e2e/cypress     (1280x800)
+     /screenshots/02-member-journey.cy.js/11-member-create-prompt-form.png
+  -  e2e/cypress     (1280x800)
+     /screenshots/02-member-journey.cy.js/12-member-prompt-created.png
+  -  e2e/cypress     (1280x800)
+     /screenshots/02-member-journey.cy.js/13-member-prompt-edited.png
+  -  e2e/cypress     (1280x800)
+     /screenshots/02-member-journey.cy.js/14-member-my-profile.png
+  -  e2e/cypress     (1280x800)
+     /screenshots/02-member-journey.cy.js/15-member-users-page.png
+  -  e2e/cypress     (1280x800)
+     /screenshots/02-member-journey.cy.js/16-member-account-updated.png
+  -  e2e/cypress     (1280x800)
+     /screenshots/02-member-journey.cy.js/17-member-prompt-deleted.png
+  -  e2e/cypress     (1280x800)
+     /screenshots/02-member-journey.cy.js/18-member-wrong-password.png
+  -  e2e/cypress     (1280x800)
+     /screenshots/02-member-journey.cy.js/19-member-account-deleted.png
+
+
+  (Video)
+
+  -  Video output: e2e/cypress/videos/02-member-journey.cy.js.mp4
+
+
+================================================================================
+
+  (Run Finished)
+
+
+       Spec                                              Tests  Passing  Failing  Pending  Skipped
+  ┌────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ ✔  01-visitor.cy.js                         00:12        7        7        -        -        - │
+  ├────────────────────────────────────────────────────────────────────────────────────────────────┤
+  │ ✔  02-member-journey.cy.js                  00:24       11       11        -        -        - │
+  └────────────────────────────────────────────────────────────────────────────────────────────────┘
+    ✔  All specs passed!                        00:36       18       18        -        -        -

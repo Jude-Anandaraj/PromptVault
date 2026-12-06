@@ -8,6 +8,20 @@ export default defineConfig({
     baseUrl: "https://prompt-valut.netlify.app",
     specPattern: "cypress/e2e/**/*.cy.js",
     supportFile: "cypress/support/e2e.js",
+    setupNodeEvents(on) {
+      // Headless browsers start with a small window (1280x720), smaller than the 1280x800 page,
+      // so screenshots and videos would show scrollbars. Use a full HD window instead.
+      on("before:browser:launch", (browser, launchOptions) => {
+        if (browser.family === "chromium" && browser.isHeadless) {
+          launchOptions.args.push("--window-size=1920,1080");
+        }
+        if (browser.name === "electron" && browser.isHeadless) {
+          launchOptions.preferences.width = 1920;
+          launchOptions.preferences.height = 1080;
+        }
+        return launchOptions;
+      });
+    },
   },
   viewportWidth: 1280,
   viewportHeight: 800,
