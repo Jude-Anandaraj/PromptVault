@@ -29,6 +29,7 @@ Before the first start, fill in `MONGODB_URI` and `JWT_SECRET` in `.env` (see [E
 | `npm run seed` | adds the starting categories to the database |
 | `npm run seed:demo` | adds the categories, 4 demo accounts (one of them an admin) and 12 sample prompts (needs `DEMO_PASSWORD` in `.env`) |
 | `npm run make-admin -- someone@example.com` | makes an existing account an admin; add `--remove` to make it a member again |
+| `npm run cleanup` | lists leftover test accounts and test prompts; add `-- --keep you@example.com --confirm` to delete them |
 
 `npm run seed:demo` creates the members `alex.demo@example.com`, `priya.demo@example.com` and `sam.demo@example.com`, and the admin `admin.demo@example.com`, all using the password in `DEMO_PASSWORD`. It adds 3 sample prompts in each category. Running it again only adds what is missing. Keep `DEMO_PASSWORD` private: anyone who knows it can log in as the demo accounts on the live site.
 
@@ -65,6 +66,7 @@ route  →  middleware  →  controller  →  model  →  MongoDB
 | `scripts/seed-categories.js` | adds the starting categories (`npm run seed`) |
 | `scripts/seed-demo.js` | adds demo accounts and sample prompts (`npm run seed:demo`) |
 | `scripts/make-admin.js` | gives an account the admin role (`npm run make-admin`) |
+| `scripts/cleanup-test-data.js` | deletes leftover test accounts and prompts (`npm run cleanup`) |
 | `utils/token.js` | creates and checks JWT login tokens |
 | `utils/password.js` | hashes and checks passwords with bcrypt |
 
