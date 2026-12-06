@@ -79,7 +79,7 @@ export default function Auth({ mode }) {
               placeholder="At least 8 characters"
             />
           </label>
-          {error && <div className="alert error">{error}</div>}
+          {error && <div className="alert error" role="alert">{error}</div>}
           <button className="button full" disabled={busy}>
             {busy ? "Please wait..." : isRegister ? "Create account" : "Log in"}
           </button>

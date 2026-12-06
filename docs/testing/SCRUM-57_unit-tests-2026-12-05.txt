@@ -1,0 +1,21 @@
+
+> promptvault-client@1.0.0 test
+> vitest run --reporter=verbose
+
+
+ RUN  v5.1.2 C:/Users/Amitabhbhattacharjee/Downloads/PromptVault_VSCode_Handoff/PromptVault_VSCode_Handoff/PromptVault/client
+
+ ✓ src/pages/submission.test.jsx > PromptVault interface > shows the PromptVault logo link on Explore 205ms
+ ✓ src/pages/submission.test.jsx > PromptVault interface > shows visitor navigation without member-only links 21ms
+ ✓ src/pages/submission.test.jsx > PromptVault interface > shows member navigation and signs out 40ms
+ ✓ src/pages/submission.test.jsx > PromptVault interface > shows Categories for administrators 15ms
+ ✓ src/pages/submission.test.jsx > PromptVault interface > renders PromptCard content and destination 43ms
+ ✓ src/pages/submission.test.jsx > PromptVault interface > submits Sign In, stores the session, and returns home 51ms
+ ✓ src/pages/submission.test.jsx > PromptVault interface > shows a Sign In API error 30ms
+ ✓ src/pages/submission.test.jsx > PromptVault interface > shows singular and plural prompt counts for members 17ms
+
+ Test Files  1 passed (1)
+      Tests  8 passed (8)
+   Start at  19:47:44
+   Duration  8.89s (environment 77%, import 16%, tests 5%, transform 2%)
+

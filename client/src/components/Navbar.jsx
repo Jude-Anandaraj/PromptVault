@@ -9,15 +9,17 @@ export default function Navbar() {
     <header className="topbar">
       <div className="nav-inner">
         <Link to="/" className="brand" aria-label="PromptVault home">
-          <span>PromptVault</span>
+          <img src="/promptvault-logo.png" alt="" className="brand-logo" />
         </Link>
         <nav>
           <NavLink to="/" end aria-label="Explore" title="Explore">
             <Compass size={16} /> <span className="nav-text">Explore</span>
           </NavLink>
-          <NavLink to="/users" className="create-link" aria-label="Users" title="Users">
-            <UsersRound size={16} /> <span className="nav-text">Users</span>
-          </NavLink>
+          {user && (
+            <NavLink to="/users" className="create-link" aria-label="Users" title="Users">
+              <UsersRound size={16} /> <span className="nav-text">Users</span>
+            </NavLink>
+          )}
           {/* On phones only the icons show, so the links keep their names in aria-label and title. */}
           {user && (
             <NavLink to="/create" className="create-link" aria-label="Create prompt" title="Create prompt">
@@ -43,14 +45,16 @@ export default function Navbar() {
                 {isAdmin && <span className="role-badge">Admin</span>}
               </Link>
               <button
-                className="icon-button"
-                title="Log out"
+                className="icon-button sign-out-button"
+                title="Sign out"
+                aria-label="Sign out"
                 onClick={() => {
                   signOut();
                   navigate("/");
                 }}
               >
                 <LogOut size={17} />
+                <span className="sign-out-text">Sign out</span>
               </button>
             </>
           ) : (
