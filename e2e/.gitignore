@@ -1,0 +1,5 @@
+# Cypress writes these on every run. The chosen recording and screenshots
+# are copied to docs/testing/cypress/ instead.
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/

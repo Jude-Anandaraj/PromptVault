@@ -1,0 +1,18 @@
+{
+  "name": "promptvault-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "End-to-end tests for PromptVault, written with Cypress.",
+  "scripts": {
+    "e2e": "cypress run --browser chrome",
+    "e2e:electron": "cypress run",
+    "e2e:open": "cypress open"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "devDependencies": {
+    "cypress": "^16.5.0"
+  }
+}

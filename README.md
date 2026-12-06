@@ -29,6 +29,7 @@ PromptVault/
 │   ├── scripts/            database seed script
 │   └── utils/              shared helpers, e.g. login tokens
 ├── docs/                   project documents and evidence
+├── e2e/                    Cypress end-to-end tests (see e2e/README.md)
 ├── postman/                Postman collection for API tests
 ├── netlify.toml            Netlify build and redirect settings
 ├── .gitignore
@@ -46,6 +47,7 @@ PromptVault/
 | Git | any recent version | version control |
 | MongoDB | local Community Server or a MongoDB Atlas cluster | database |
 | Postman | any version | API testing |
+| Google Chrome | any recent version | runs the Cypress end-to-end tests |
 
 ## Running the project
 
