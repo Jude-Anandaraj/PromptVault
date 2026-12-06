@@ -13,3 +13,6 @@ Role limits on the site | Admin pages hidden from a member | Not clicked. API me
 
 API create, edit, and delete of a disposable prompt passed. See Sprint4/A07-backend-test-log.txt.
 That prompt was removed.
+
+Retest by Jude Anandaraj, 6 December 2026: the two Fail rows pass once the page has finished
+loading. See READ-ME.txt.
