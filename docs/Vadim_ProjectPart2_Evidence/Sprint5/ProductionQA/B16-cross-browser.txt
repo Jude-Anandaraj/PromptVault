@@ -1,0 +1,18 @@
+B16 desktop, mobile, second browser
+Date: 5 December 2026
+Site: https://prompt-valut.netlify.app/
+
+Chrome desktop 1280x800
+home-desktop-chrome.png
+Nav, hero, and search are on the page. The prompt count on screen says 0.
+
+Chrome mobile 390x844
+home-mobile-chrome.png
+The headline is cut off on the right. The top right control reads "Sig" because Sign up does not fit. The prompt area still says Loading prompts...
+
+Edge desktop 1280x800
+home-desktop-edge.png
+The home page opened. Same layout as the Chrome desktop shot.
+
+Firefox was not used.
+No layout fix was made in this pass. The clipped mobile header is still there.

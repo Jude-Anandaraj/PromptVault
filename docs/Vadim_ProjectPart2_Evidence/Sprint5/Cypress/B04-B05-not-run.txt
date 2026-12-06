@@ -1,0 +1,6 @@
+B04 and B05
+Date: 5 December 2026
+
+Cypress was not installed and no spec was executed.
+There is no Cypress video and no pass/fail run output.
+Do not mark B04 or B05 Done from this folder.

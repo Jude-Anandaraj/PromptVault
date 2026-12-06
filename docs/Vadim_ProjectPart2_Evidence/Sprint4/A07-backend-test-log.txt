@@ -1,0 +1,21 @@
+A07 prompt CRUD
+Site: https://prompt-valut.netlify.app/api
+Date: 5 December 2026
+Passwords and tokens are not written here.
+
+Request | Expected | Actual | Result
+register owner | 201 | 201 | Pass
+register second member | 201 | 201 | Pass
+GET /prompts | 200 | 200 | Pass
+POST /prompts with only a title, owner token | 400 | 400 | Pass
+error text: Validation failed.
+POST /prompts with a full body and no token | 401 | 401 | Pass
+POST /prompts with a full body, owner token | 201 | 201 | Pass
+GET /prompts/:id of that row | 200 | 200 | Pass
+PUT /prompts/:id with the other member token | 403 | 403 | Pass
+DELETE /prompts/:id with the other member token | 403 | 403 | Pass
+PUT /prompts/:id with the owner token | 200 | 200 | Pass
+DELETE /prompts/:id with the owner token | 200 | 200 | Pass
+GET /prompts/:id after delete | 404 | 404 | Pass
+
+The created prompt was deleted in the last step.
